@@ -45,7 +45,7 @@ Exemplo:
      void* p;
      char* p_aux_char;
      p = &c;
-     p_aux_char = (int*)p;
+     p_aux_char = (char*)p;
      *p_aux_char = ‘m’;
 
 
@@ -54,7 +54,7 @@ Poderíamos ainda realizar o mesmo procedimento de uma forma mais resumida, real
      char c;
      void* p;
      p = &c;
-     *((int*)p)  = ‘m’;
+     *((char*)p)  = ‘m’;
 
 [Exemplo simples sobre uso de ponteiro nulo](https://github.com/bio-automata/DDSL4C/blob/master/null_pointer_example.c)
 
