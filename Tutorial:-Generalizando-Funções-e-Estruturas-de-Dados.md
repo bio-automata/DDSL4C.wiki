@@ -4,7 +4,7 @@
 
 Um ponteiro nulo é capaz de referenciar qualquer tipo de dados, primitivos ou compostos (struct), sendo um recurso poderoso quando se trata da construção de funções e estruturas de dados genéricas. Tendo domínio sobre estes princípios, bastaria a nós, construir uma única vez determinada função ou estrutura de dados, a qual seria capaz de manipular dados de qualquer tipo, inclusive, dados heterogêneos (variáveis de diferentes tipos de dados ao mesmo tempo), dessa forma poderíamos utilizá-la para os mais diversos propósitos.
 
-Em contrapartida, esta maior flexibilidade, exige um esforço adicional: a desvantagem do uso de ponteiros de tipo void reside sobre a impossibilidade de os desreferenciarmos diretamente, fato que nos obriga a primeiramente realizar uma conversão de tipo (cast) para transformá-lo no tipo de dados desejado, para só então desreferenciá-lo.
+Em contrapartida, esta maior flexibilidade, exige um esforço adicional: a desvantagem do uso de ponteiros de tipo void reside sobre a impossibilidade de os desreferenciarmos diretamente, fato que nos obriga a primeiramente realizar uma conversão de tipo (cast) para transformá-lo no tipo de dados desejado, e só então desreferenciá-lo.
 
 Este documento não se trata de um guia completo sobre ponteiros para tipo void, mas apenas elucida brevemente os conceitos básicos para sua utilização na implementação de TADs genéricas. Embora este texto tenha sido escrito da forma mais “enxuta” o possível, maiores informações podem ser encontradas diretamente no código-fonte de exemplo.
 
@@ -69,7 +69,7 @@ Funções podem tanto retornar um ponteiro nulo como também recebê-los como ar
      }
 
 
-As funções de alocação dinâmica podem ser utilizadas seguindo os mesmos procedimentos aprendidos durante as disciplinas de Estruturas de Dados, de forma similar como quando trabalhamos com tipos de dados específicos. O seguinte exemplo aborda como poderíamos alocar um vetor de 100 posições ou para uma variável de 100 bits:
+As funções de alocação dinâmica podem ser utilizadas seguindo os mesmos procedimentos aprendidos durante as disciplinas de Estruturas de Dados, de forma similar como quando trabalhamos com tipos de dados específicos. O seguinte exemplo aborda como poderíamos alocar um vetor de 100 posições (para variáveis de 1 byte, char por exemplo) ou para uma variável de 100 bytes:
 
      void* p;
      p = malloc(100);
