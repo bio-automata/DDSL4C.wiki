@@ -31,9 +31,9 @@ Como dito anteriormente, ponteiros nulos não podem ser desreferenciados diretam
 
 Dessa forma, ao trabalharmos com ponteiros nulos devemos respeitar o seguinte procedimento antes de acessarmos seu conteúdo:
 
-1 Converter o ponteiro nulo para um ponteiro de tipo desejado; por exemplo se desejamos armazenar o conteúdo de uma variável inteira devemos convertê-lo para um ponteiro para inteiros <<int*>>.
+     1 Converter o ponteiro nulo para um ponteiro de tipo desejado; por exemplo se desejamos armazenar o conteúdo de uma variável inteira devemos convertê-lo para um ponteiro para inteiros <<int*>>.
            
-1  Uma vez convertido, o ponteiro nulo agora passa a ser um ponteiro de algum tipo específico e dessa forma podemos desreferenciá-lo para acessar ou definir seu conteúdo.
+     1  Uma vez convertido, o ponteiro nulo agora passa a ser um ponteiro de algum tipo específico e dessa forma podemos desreferenciá-lo para acessar ou definir seu conteúdo.
 
 Exemplo:
 
